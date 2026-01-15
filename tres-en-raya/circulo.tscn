@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dgo1aldnhkplu"]
+
+[ext_resource type="Texture2D" uid="uid://g3a16uuaq88n" path="res://assets/circulo.png" id="1_gc35q"]
+
+[node name="Circulo" type="Sprite2D" groups=["circulos"]]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_gc35q")

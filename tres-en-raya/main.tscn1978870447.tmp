@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://3iyxcteooovd"]
+
+[ext_resource type="Script" uid="uid://pr1pxlntm4bt" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://be438nm3gsvbu" path="res://tablero.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_0xm2m")
+
+[node name="Tablero" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(300, 300)

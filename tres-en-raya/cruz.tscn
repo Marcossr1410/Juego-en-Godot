@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8cy50j7pt4ag"]
+
+[ext_resource type="Texture2D" uid="uid://cgpqyna47sy18" path="res://assets/cruz.png" id="1_0nwpw"]
+
+[node name="Cruz" type="Sprite2D" groups=["cruces"]]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_0nwpw")

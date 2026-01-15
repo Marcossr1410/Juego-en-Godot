@@ -1,0 +1,65 @@
+[gd_scene load_steps=4 format=3 uid="uid://c55by2vofd2yo"]
+
+[ext_resource type="Script" uid="uid://dwmii38klm5qt" path="res://menu_juego_terminado.gd" id="1_dugwe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5kkvx"]
+bg_color = Color(0, 0.23921569, 0.30588236, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.9048647, 0.80499303, 0.1454666, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dugwe"]
+bg_color = Color(0.424672, 0.68309665, 0.21590018, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="MenuJuegoTerminado" type="CanvasLayer"]
+script = ExtResource("1_dugwe")
+
+[node name="PanelJuegoTerminado" type="Panel" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -350.0
+offset_top = -125.0
+offset_right = 50.0
+offset_bottom = 125.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_5kkvx")
+
+[node name="ResultadoLabel" type="Label" parent="."]
+offset_left = 166.5
+offset_top = 200.0
+offset_right = 433.5
+offset_bottom = 258.0
+theme_override_font_sizes/font_size = 36
+text = "Jugador 1 Gana!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotonReiniciar" type="Button" parent="."]
+offset_left = 175.0
+offset_top = 300.0
+offset_right = 425.0
+offset_bottom = 363.0
+theme_override_font_sizes/font_size = 31
+theme_override_styles/normal = SubResource("StyleBoxFlat_dugwe")
+text = "Reiniciar partida"
+
+[connection signal="pressed" from="BotonReiniciar" to="." method="_on_boton_reiniciar_pressed"]

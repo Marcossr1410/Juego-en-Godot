@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://be438nm3gsvbu"]
+
+[ext_resource type="Texture2D" uid="uid://cvg8s82uummim" path="res://assets/tablero.png" id="1_adh7g"]
+
+[node name="Tablero" type="Sprite2D"]
+texture = ExtResource("1_adh7g")
